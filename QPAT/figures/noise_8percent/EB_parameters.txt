@@ -1,0 +1,28 @@
+=============================================
+Empirical Bayes Reconstruction Summary
+=============================================
+
+Date: 03-Jul-2026 12:05:14
+
+Phantom type                      : blobs
+Number of reconstruction nodes N  : 2429
+Number of posterior samples       : 100
+
+Noise model
+Noise standard deviation sigma    : 0.0598411408
+Noise variance sigma^2            : 0.003580962132
+
+Empirical Bayes estimates
+Matern smoothness nu              : 1.5
+Estimated mean mu_hat             : 0.6457549475
+Estimated amplitude epsilon_hat   : 0.3203004662
+Estimated length scale l_hat      : 0.1013607949
+Maximum log evidence              : 3764.01203
+
+Reconstruction diagnostics
+Relative L2 error gamma one draw  : 1.5351924477e-01
+Relative L2 error gamma mean      : 1.0961123563e-01
+Relative L2 error H mean          : 6.0034736135e-02
+
+Suggested caption text
+Empirical Bayes estimates: mu_hat = 0.6458, epsilon_hat = 0.3203, l_hat = 0.1014, nu = 1.50, sigma = 0.05984.

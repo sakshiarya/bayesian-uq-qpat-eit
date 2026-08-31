@@ -1,0 +1,62 @@
+=============================================
+EIT Posterior DBAR Reconstruction Summary
+=============================================
+
+Date: 03-Jul-2026 17:33:27
+
+Noise relative level              : 0.02
+Complex NtD noise scale sigmaN    : 0.001165519966
+Vectorized noise scale sigma_y    : 0.0008241470718
+Prior rank used                   : 100
+Number of posterior samples       : 100
+NtD matrix size Nm                : 32
+Nvec                              : -16
+Nvec                              : -15
+Nvec                              : -14
+Nvec                              : -13
+Nvec                              : -12
+Nvec                              : -11
+Nvec                              : -10
+Nvec                              : -9
+Nvec                              : -8
+Nvec                              : -7
+Nvec                              : -6
+Nvec                              : -5
+Nvec                              : -4
+Nvec                              : -3
+Nvec                              : -2
+Nvec                              : -1
+Nvec                              : 1
+Nvec                              : 2
+Nvec                              : 3
+Nvec                              : 4
+Nvec                              : 5
+Nvec                              : 6
+Nvec                              : 7
+Nvec                              : 8
+Nvec                              : 9
+Nvec                              : 10
+Nvec                              : 11
+Nvec                              : 12
+Nvec                              : 13
+Nvec                              : 14
+Nvec                              : 15
+Nvec                              : 16
+Ntrig                             : 16
+
+NtD diagnostics
+True Hermitian error              : 1.0102142623e-04
+Noisy Hermitian error             : 0.0000000000e+00
+Posterior Hermitian error         : 0.0000000000e+00
+
+Noise and posterior diagnostics
+Actual relative noise             : 1.4240240270e-02
+Posterior relative NtD error      : 2.7521374095e-03
+
+Reconstruction diagnostics
+Rel L2 error true-data DBAR recon : 1.5234572507e-01
+Rel L2 error posterior mean recon : 1.5799532294e-01
+Rel L2 error post-mean NtD recon  : 1.5710029525e-01
+
+Suggested caption text
+EIT experiment with 0.02 relative complex Hermitian noise, prior rank 100, and 100 posterior NtD samples.

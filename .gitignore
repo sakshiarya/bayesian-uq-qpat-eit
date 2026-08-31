@@ -1,0 +1,18 @@
+# MATLAB autosave / temporary files
+*.asv
+*.m~
+*.autosave
+
+# OS/editor metadata
+.DS_Store
+Thumbs.db
+*~
+
+# MATLAB generated files
+slprj/
+codegen/
+*.mex*
+
+# Cluster logs
+slurm-*.out
+*.log
