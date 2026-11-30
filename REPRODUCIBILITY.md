@@ -1,4 +1,5 @@
-Reproducibility of Numerical Experiments
+## Reproducibility of Numerical Experiments
+
 The saved .mat files provided in this repository correspond to the numerical experiments presented in the paper.
 
 For convenience, the number of posterior samples in the distributed MATLAB scripts may be set to a small value (e.g., Nsamp_post = 2 in the OOEIT implementation) to enable a quick verification of the installation, dependencies, and functionality of the computational pipeline.
