@@ -1,6 +1,11 @@
-# Reproducing the numerical experiments
+Reproducibility of Numerical Experiments
+The saved .mat files provided in this repository correspond to the numerical experiments presented in the paper.
 
-This repository is organized so that the QPAT and EIT experiments can be rerun from MATLAB. The EIT folders include the precomputed measurement-space priors used by the supplied experiment scripts, while also retaining the scripts needed to regenerate those priors from scratch.
+For convenience, the number of posterior samples in the distributed MATLAB scripts may be set to a small value (e.g., Nsamp_post = 2 in the OOEIT implementation) to enable a quick verification of the installation, dependencies, and functionality of the computational pipeline.
+
+To reproduce the posterior uncertainty quantification results reported in the paper, users should set the number of posterior samples to 100 in the corresponding scripts. Alternatively, users may increase this number according to their desired sampling accuracy and available computational resources.
+
+The supplied .mat files contain the precomputed results from the numerical experiments reported in the paper, including the posterior conductivity realizations and associated uncertainty estimates. These files can be used directly for visualization and analysis without rerunning the computationally expensive reconstruction procedures.
 
 ## Software
 
